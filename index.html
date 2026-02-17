@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta de Apresentação - Herbert Dantas</title>
+    <style>
+        :root {
+            --picpay-green: #11C76F;
+            --picpay-dark: #1d1d1d;
+            --text-color: #333;
+            --bg-color: #f0f2f5;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 40px 20px;
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 800px;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Barra lateral verde decorativa */
+        .container::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 8px;
+            background-color: var(--picpay-green);
+        }
+
+        header {
+            margin-bottom: 40px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: var(--picpay-dark);
+            margin: 0;
+        }
+
+        .subtitle {
+            color: var(--picpay-green);
+            font-weight: 600;
+            font-size: 16px;
+            margin-top: 5px;
+        }
+
+        /* Efeito de Digitação */
+        .typing-container {
+            font-size: 18px;
+            font-weight: bold;
+            color: #555;
+            margin-bottom: 30px;
+            height: 30px; /* reserva espaço */
+        }
+        
+        .typing-cursor {
+            display: inline-block;
+            width: 2px;
+            height: 18px;
+            background-color: var(--picpay-green);
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        .content p {
+            line-height: 1.8;
+            margin-bottom: 20px;
+            font-size: 15px;
+            text-align: justify;
+        }
+
+        .highlight {
+            background-color: rgba(17, 199, 111, 0.1);
+            padding: 0 4px;
+            border-radius: 4px;
+            font-weight: 600;
+            color: #0d8a4d;
+        }
+
+        .footer {
+            margin-top: 40px;
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn {
+            background-color: var(--picpay-green);
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(17, 199, 111, 0.3);
+            background-color: #0ea85e;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--picpay-green);
+            color: var(--picpay-green);
+        }
+
+        .btn-outline:hover {
+            background-color: rgba(17, 199, 111, 0.1);
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            .container { padding: 30px; }
+            header { flex-direction: column; align-items: flex-start; gap: 10px; }
+            .footer { flex-direction: column; }
+            .btn { width: 100%; justify-content: center; }
+        }
+
+        @media print {
+            body { background-color: white; padding: 0; }
+            .container { box-shadow: none; padding: 0; width: 100%; max-width: 100%; }
+            .btn { display: none; } /* Esconde botões na impressão */
+            .typing-cursor { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div>
+                <h1>Herbert Dantas da Silva</h1>
+                <div class="subtitle">Analista de Dados & Operações</div>
+            </div>
+            <div style="text-align: right; font-size: 13px; color: #777;">
+                São Paulo, SP<br>
+                (11) 98825-8394 </div>
+        </header>
+
+        <div class="typing-container">
+            <span id="typing-text"></span><span class="typing-cursor"></span>
+        </div>
+
+        <div class="content">
+            <p>
+                Olá, Time de Talentos e Operações do PicPay!
+            </p>
+            <p>
+                Acompanho a trajetória do PicPay e como vocês transformaram a relação dos brasileiros com o dinheiro. Ao ler a descrição da vaga para a <strong>Célula de Dados em Operações</strong>, identifiquei imediatamente o ambiente onde minha <span class="highlight">Atitude de Dono</span> pode gerar mais impacto.
+            </p>
+            <p>
+                Atualmente na RD Saúde, atuo na intersecção entre dados e processos. Minha experiência não é apenas gerar números, mas entender a dor do negócio e resolvê-la. Recentemente, automatizei um processo de auditoria usando <strong>Python e Text Analytics</strong> que elevou nossa capacidade de 12 para <strong>1.000 análises diárias</strong>. É exatamente esse tipo de ganho de eficiência e escalabilidade que quero trazer para os produtos de crédito do PicPay (Consignado, FGTS, BNPL).
+            </p>
+            <p>
+                Embora minha trajetória inclua gestão de processos industriais complexos (o que me deu uma disciplina de ferro), nos últimos anos mergulhei fundo na tecnologia. Combino a maturidade de quem conhece o "chão de fábrica" da operação com as habilidades técnicas de SQL, Power BI e Automação para eliminar trabalho manual e focar em estratégia.
+            </p>
+            <p>
+                Estou entusiasmado com a possibilidade de usar minha franqueza e determinação para ajudar o time a encontrar as <strong>causas-raiz</strong> dos desvios e garantir que a operação rode lisa, simples e eficiente.
+            </p>
+            <p>
+                Topo qualquer desafio para fazer parte desse ecossistema. Vamos bater um papo?
+            </p>
+            <p style="margin-top: 30px; font-weight: bold;">
+                Atenciosamente,<br>
+                Herbert Dantas
+            </p>
+        </div>
+
+        <div class="footer">
+            
+            <a href="https://www.linkedin.com/in/herbert-dantas-da-silva-a60887209/" target="_blank" class="btn btn-outline">
+                Visitar LinkedIn
+            </a>
+            <button class="btn btn-outline" id="copyEmailBtn">
+                📧 Copiar Email
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Script para Efeito de Digitação
+        const textToType = "Para: Célula de Dados e Operações do PicPay";
+        const typingElement = document.getElementById('typing-text');
+        let index = 0;
+
+        function typeWriter() {
+            if (index < textToType.length) {
+                typingElement.innerHTML += textToType.charAt(index);
+                index++;
+                setTimeout(typeWriter, 50); // Velocidade da digitação
+            }
+        }
+
+        // Inicia a digitação quando a página carrega
+        window.onload = typeWriter;
+
+        // Script para Copiar Email
+        document.getElementById('copyEmailBtn').addEventListener('click', function() {
+            const email = "herbertbezerradasilva@gmail.com";
+            navigator.clipboard.writeText(email).then(() => {
+                const originalText = this.innerText;
+                this.innerText = "✅ Email Copiado!";
+                this.style.backgroundColor = "#e0fdf0";
+                setTimeout(() => {
+                    this.innerText = originalText;
+                    this.style.backgroundColor = "transparent";
+                }, 2000);
+            });
+        });
+    </script>
+</body>
+</html>
